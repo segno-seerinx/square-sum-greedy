@@ -1,0 +1,3 @@
+lo 100000000 hi 2400000000 R 0,8 checked 287500000 fails 0  maxTries 12 secs 2
+lo 100000000 hi 31000000000 R 3,7,11,15 checked 7725000000 fails 0  maxTries 24 secs 68
+lo 100000000 hi 710000000000 R 10,14 checked 88737500000 fails 0  maxTries 41 secs 963
